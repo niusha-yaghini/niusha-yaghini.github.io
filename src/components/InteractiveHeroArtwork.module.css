@@ -1,0 +1,19 @@
+/* Only the fixed frame participates in hit testing, even at the edges. */
+.frame > * {
+  pointer-events: none;
+}
+
+.frame > :global(.dot-field) {
+  translate: var(--field-offset);
+}
+
+/* The back and front SVGs share a path and must stay aligned. */
+.frame > :global(.orbits) {
+  translate: var(--orbit-offset);
+}
+
+/* The picture retains its original drift animation. */
+.frame > :global(.surface) img {
+  translate: var(--surface-offset);
+  rotate: var(--surface-rotation);
+}
