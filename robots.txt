@@ -1,4 +1,0 @@
-User-Agent: *
-Allow: /
-
-Sitemap: https://niusha-yaghini.github.io/portfolio/sitemap.xml

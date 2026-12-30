@@ -1,0 +1,68 @@
+/* Keep the original GitHub syntax colors in light mode. */
+@media screen {
+  [data-theme="dark"] .prose {
+    --code-keyword: #eda9b3;
+    --code-value: #a4c8ee;
+    --code-string: #b6d6ba;
+    --code-symbol: #edc495;
+
+    .hljs {
+      background: var(--code-surface);
+    }
+    :is(.hljs, .hljs-subst, .hljs-strong, .hljs-emphasis) {
+      color: var(--article-ink);
+    }
+    :is(
+      .hljs-doctag,
+      .hljs-keyword,
+      .hljs-template-tag,
+      .hljs-template-variable,
+      .hljs-type,
+      .hljs-variable.language_
+    ) {
+      color: var(--code-keyword);
+    }
+    :is(.hljs-title, .hljs-title.class_.inherited__) {
+      color: var(--accent-ink);
+    }
+    :is(
+      .hljs-attr,
+      .hljs-attribute,
+      .hljs-literal,
+      .hljs-meta,
+      .hljs-number,
+      .hljs-operator,
+      .hljs-variable,
+      .hljs-selector-attr,
+      .hljs-selector-class,
+      .hljs-selector-id,
+      .hljs-section
+    ) {
+      color: var(--code-value);
+    }
+    :is(
+      .hljs-regexp,
+      .hljs-string,
+      .hljs-name,
+      .hljs-quote,
+      .hljs-selector-tag,
+      .hljs-selector-pseudo
+    ) {
+      color: var(--code-string);
+    }
+    :is(.hljs-built_in, .hljs-symbol, .hljs-bullet) {
+      color: var(--code-symbol);
+    }
+    :is(.hljs-comment, .hljs-code, .hljs-formula) {
+      color: var(--color-muted);
+    }
+    .hljs-addition {
+      color: var(--code-string);
+      background: var(--color-sage);
+    }
+    .hljs-deletion {
+      color: var(--code-keyword);
+      background: #422b35;
+    }
+  }
+}
