@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380">
+<defs>
+ <linearGradient id="ground" x2=".95" y2="1"><stop stop-color="#edeaf6"/><stop offset="1" stop-color="#d1cae8"/></linearGradient>
+ <linearGradient id="page" x2=".7" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f2f0ff"/></linearGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#6c638d" opacity=".29"/></pattern>
+ <filter id="soft" x="-60%" width="220%" y="-70%" height="260%"><feGaussianBlur stdDeviation="13"/></filter>
+ <rect id="paper" width="180" height="224" rx="10"/>
+ <g id="layer"><use href="#paper" y="12" fill="#53477c" opacity=".24" filter="url(#soft)"/><use href="#paper" stroke="#958abe" stroke-width="1.4"/></g>
+</defs>
+<path fill="url(#ground)" d="M0 0h640v380H0z"/><path fill="url(#dots)" d="M0 0h640v380H0z"/>
+<g fill="none" stroke="#8a80b1" stroke-width="1.6" stroke-dasharray="5 6">
+ <path d="m-20 240 152-83 161 92 213-114 157 91M73 392l282-163 111 67 181-98M83 -7l340 196M311 200l235-134"/>
+</g>
+<g fill="#8478ad" stroke="#edeaf7" stroke-width="3">
+ <circle cx="132" cy="157" r="7"/><circle cx="517" cy="268" r="7"/><circle cx="506" cy="135" r="7"/><circle cx="166" cy="338" r="6"/><circle cx="184" cy="51" r="6"/>
+</g>
+<g transform="matrix(.86 .48 -.78 .45 328 45)">
+ <use href="#layer" transform="translate(103 114)" fill="#afa5d3"/>
+ <use href="#layer" transform="translate(69 76)" fill="#c7bfe3"/>
+ <use href="#layer" transform="translate(35 38)" fill="#e2dbf4"/>
+ <use href="#layer" fill="url(#page)"/>
+ <rect width="68" height="11" x="23" y="25" rx="4" fill="#8278ac"/>
+ <path stroke="#b3abc9" stroke-width="6" stroke-linecap="round" d="M26 56h127M26 74h116M26 92h66M26 124h122M26 142h98M26 160h127M26 178h71"/>
+ <path fill="#9e8ecd" opacity=".37" d="M21 64h129v19H21zM21 132h113v19H21z"/>
+</g>
+</svg>

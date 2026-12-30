@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380">
+ <defs>
+ <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#f3ece1"/><stop offset="1" stop-color="#e5d7c6"/></linearGradient>
+ <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse" y="6"><path d="M16 0H0V16" stroke="#937b65" stroke-width="1" opacity=".38" fill="none"/></pattern>
+ <pattern id="bits" width="16" height="16" patternUnits="userSpaceOnUse" y="6"><rect width="15" height="15" fill="#443932"/></pattern>
+ </defs>
+ <rect width="640" height="380" fill="url(#bg)"/>
+ <rect width="640" height="380" fill="url(#grid)"/>
+ <path fill="none" stroke-width="2.5" stroke="#907a64" d="M192 90V54h36m184 0h36v36m0 200v36h-36m-184 0h-36v-36"/>
+ <g fill="#b29a85" opacity=".48">
+ <rect x="80" y="102" width="16" height="16"/><rect x="128" y="246" width="16" height="16"/><rect x="528" y="278" width="16" height="16"/><rect x="496" y="86" width="16" height="16"/><rect x="464" y="166" width="16" height="16"/><rect x="96" y="198" width="16" height="16"/><rect x="480" y="230" width="16" height="16"/><rect x="160" y="166" width="16" height="16"/><rect x="144" y="294" width="16" height="16"/><rect x="544" y="134" width="16" height="16"/><rect x="128" y="54" width="16" height="16"/><rect x="512" y="198" width="16" height="16"/>
+ </g>
+ <path fill="url(#bits)" d="M240 86h64v16h96V86h16v48h-16v16h-16v16h-16v32h-16v16h-16v32h-16v32h-16v32h-32v-48h16v-32h16v-32h16v-16h16v-32h16v-16h-80v-16h-32z"/>
+ <path d="M248 102Q334 131 399 108Q333 169 284 294" stroke="#3b342e" opacity=".78" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <path fill="#816a56" opacity=".55" d="M224 86h16v32h-16zM304 86h32v16h-32zM256 118h16v16h-16zM336 134h16v16h-16zM320 166h16v16h-16zM304 182h16v16h-16zM288 214h16v16h-16zM272 246h16v16h-16zM256 278h16v16h-16zM304 278h16v16h-16zM336 214h16v16h-16zM368 166h16v16h-16z"/>
+</svg>

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,16868,a=>{"use strict";var b=a.i(43476),c=a.i(63209),d=a.i(72328);a.s(["default",0,function({children:a}){let e=(0,d.f)();return(0,b.jsx)(c.f,{reducedMotion:"user",skipAnimations:!!e,children:(0,b.jsx)("div",{className:"page-enter",children:a})})}])}]);
