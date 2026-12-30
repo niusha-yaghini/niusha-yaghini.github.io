@@ -17,10 +17,10 @@ if (
   );
 }
 
-export const origin = site.origin + "/portfolio";
+export const origin = site.origin;
 
 const socialImage = {
-  url: new URL("/portfolio/images/brand/social-portfolio-v2.png", site).href,
+  url: new URL("/images/brand/social-portfolio-v2.png", site).href,
   width: 1200,
   height: 627,
   type: "image/png",

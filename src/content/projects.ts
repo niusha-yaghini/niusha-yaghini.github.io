@@ -82,7 +82,7 @@ export const projects: Project[] = [
     description:
       "DocMind answers questions about uploaded documents. It combines semantic and keyword search, reranks passages locally, and lets readers check a streamed answer against the text it cites.",
     coverImage: {
-      src: "/portfolio/images/projects/docmind.svg",
+      src: "/images/projects/docmind.svg",
       alt: "Illustration of layered documents with highlighted passages",
     },
     repository: profile.github + "/docmind-rag",
@@ -96,7 +96,7 @@ export const projects: Project[] = [
     frame: "lavender",
     screenshots: {
       overview: {
-        src: "/portfolio/images/projects/docmind-rag/cited-answer.webp",
+        src: "/images/projects/docmind-rag/cited-answer.webp",
         width: 2840,
         height: 1252,
         alt: "A saved answer about password length with the cited sample policy expanded",
@@ -105,7 +105,7 @@ export const projects: Project[] = [
       },
       workflow: [
         {
-          src: "/portfolio/images/projects/docmind-rag/documents.webp",
+          src: "/images/projects/docmind-rag/documents.webp",
           width: 2842,
           height: 1256,
           alt: "Document upload form and indexed documents with chunk counts",
@@ -113,7 +113,7 @@ export const projects: Project[] = [
             "The Documents page pairs file and text input with indexing status and chunk counts.",
         },
         {
-          src: "/portfolio/images/projects/docmind-rag/ask.webp",
+          src: "/images/projects/docmind-rag/ask.webp",
           width: 2879,
           height: 1263,
           alt: "DocMind question field with a sample query about a remote work stipend",
@@ -122,7 +122,7 @@ export const projects: Project[] = [
         },
       ],
       implementation: {
-        src: "/portfolio/images/projects/docmind-rag/api-response.webp",
+        src: "/images/projects/docmind-rag/api-response.webp",
         width: 1306,
         height: 878,
         alt: "Swagger response containing an answer and a list of source excerpts",
@@ -237,7 +237,7 @@ export const projects: Project[] = [
     description:
       "This browser-based voice assistant runs three models on a local CPU. It shows the transcript first, uses recent conversation history to answer follow-ups, and synthesizes speech on demand.",
     coverImage: {
-      src: "/portfolio/images/projects/voice.svg",
+      src: "/images/projects/voice.svg",
       alt: "Illustration of layered speech waveforms",
     },
     repository: profile.github + "/voice-assistant-asr-tts",
@@ -251,7 +251,7 @@ export const projects: Project[] = [
     frame: "sage",
     screenshots: {
       overview: {
-        src: "/portfolio/images/projects/voice-assistant/conversation.webp",
+        src: "/images/projects/voice-assistant/conversation.webp",
         width: 2844,
         height: 1272,
         alt: "A follow-up question about Paris with transcript timings and separate Play and Stop controls",
@@ -260,7 +260,7 @@ export const projects: Project[] = [
       },
       workflow: [
         {
-          src: "/portfolio/images/projects/voice-assistant/welcome.webp",
+          src: "/images/projects/voice-assistant/welcome.webp",
           width: 2878,
           height: 1262,
           alt: "Voice Assistant welcome screen with a microphone, example questions, and three local models",
@@ -371,7 +371,7 @@ export const projects: Project[] = [
     description:
       "A PyTorch model trained on MNIST classifies handwritten digits uploaded through React. An Express API validates each file and checks the prediction and confidence score returned by FastAPI.",
     coverImage: {
-      src: "/portfolio/images/projects/digits.svg",
+      src: "/images/projects/digits.svg",
       alt: "Illustration of a handwritten seven on a pixel grid",
     },
     repository: profile.github + "/digit-recognition-platform",
@@ -385,7 +385,7 @@ export const projects: Project[] = [
     frame: "neutral",
     screenshots: {
       overview: {
-        src: "/portfolio/images/projects/digit-recognition/prediction.webp",
+        src: "/images/projects/digit-recognition/prediction.webp",
         width: 698,
         height: 1116,
         alt: "An uploaded handwritten eight and its predicted digit and confidence in the results panel",

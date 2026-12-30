@@ -5,7 +5,7 @@ export const profile = {
   github: "https://github.com/niusha-yaghini",
   linkedin: "https://www.linkedin.com/in/niusha-yaghini-837b87195/",
   resume: {
-    url: "/portfolio/documents/niusha-yaghini-resume.pdf",
+    url: "/documents/niusha-yaghini-resume.pdf",
     filename: "Niusha-Yaghini-Resume.pdf",
   },
   introduction:

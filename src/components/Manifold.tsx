@@ -30,10 +30,10 @@ export function Manifold({ interactive = false }: { interactive?: boolean }) {
       <picture className="surface">
         <source
           media="(max-width: 950px)"
-          srcSet="/portfolio/images/brand/manifold-small.webp"
+          srcSet="/images/brand/manifold-small.webp"
         />
         <Image
-          src="/portfolio/images/brand/manifold.webp"
+          src="/images/brand/manifold.webp"
           width={1000}
           height={800}
           alt=""
